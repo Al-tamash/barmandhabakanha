@@ -1,26 +1,140 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Barman Dhaba Kanha - Earthy Dhaba Theme */
+:root {
+  /* Core Colors - Warm Dhaba Palette */
+  --primary: hsl(24 95% 53%);           /* Warm Orange - Main CTA */
+  --primary-foreground: hsl(0 0% 100%); /* White text on primary */
+  
+  --secondary: hsl(36 100% 94%);        /* Cream/Beige - Warm background */
+  --secondary-foreground: hsl(24 60% 25%); /* Dark brown text */
+  
+  --accent: hsl(0 84% 60%);             /* Vibrant Red - Accents */
+  --accent-foreground: hsl(0 0% 100%);  /* White text on accent */
+  
+  /* Background & Foreground */
+  --background: hsl(0 0% 100%);         /* Clean white */
+  --foreground: hsl(240 10% 3.9%);      /* Near black text */
+  
+  /* Card & Surfaces */
+  --card: hsl(36 50% 98%);              /* Slightly warm card bg */
+  --card-foreground: hsl(240 10% 3.9%);
+  
+  /* Muted elements */
+  --muted: hsl(36 30% 96%);
+  --muted-foreground: hsl(24 10% 40%);
+  
+  /* Popover */
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(240 10% 3.9%);
+  
+  /* Destructive */
+  --destructive: hsl(0 84% 60%);
+  
+  /* Borders & Inputs */
+  --border: hsl(24 20% 88%);
+  --input: hsl(24 20% 88%);
+  --ring: hsl(24 95% 53%);
+  
+  /* Radius */
+  --radius: 0.75rem;
+  
+  /* Custom - Dhaba specific */
+  --dhaba-earth: hsl(24 40% 30%);       /* Earthy brown */
+  --dhaba-gold: hsl(45 90% 55%);        /* Golden highlight */
+  --dhaba-green: hsl(142 50% 40%);      /* Fresh green */
+  --dhaba-warm-bg: hsl(36 100% 97%);    /* Warm section background */
+}
+
+.dark {
+  --primary: hsl(24 90% 55%);
+  --primary-foreground: hsl(0 0% 100%);
+  
+  --secondary: hsl(24 30% 15%);
+  --secondary-foreground: hsl(36 100% 90%);
+  
+  --accent: hsl(0 70% 55%);
+  --accent-foreground: hsl(0 0% 100%);
+  
+  --background: hsl(24 20% 8%);
+  --foreground: hsl(36 100% 95%);
+  
+  --card: hsl(24 20% 12%);
+  --card-foreground: hsl(36 100% 95%);
+  
+  --muted: hsl(24 20% 18%);
+  --muted-foreground: hsl(24 20% 65%);
+  
+  --popover: hsl(24 20% 10%);
+  --popover-foreground: hsl(36 100% 95%);
+  
+  --border: hsl(24 20% 20%);
+  --input: hsl(24 20% 20%);
+  --ring: hsl(24 90% 55%);
+  
+  --dhaba-earth: hsl(24 40% 55%);
+  --dhaba-gold: hsl(45 80% 50%);
+  --dhaba-green: hsl(142 45% 50%);
+  --dhaba-warm-bg: hsl(24 20% 10%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom utility classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-dhaba {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  }
+  
+  .gradient-warm {
+    background: linear-gradient(180deg, var(--secondary) 0%, var(--background) 100%);
+  }
+  
+  .section-padding {
+    @apply px-4 py-16 md:px-8 md:py-24 lg:px-16;
+  }
 }
