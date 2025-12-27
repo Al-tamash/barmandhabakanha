@@ -11,7 +11,7 @@ export function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1600&q=80"
+          src="/images/herosectionimg.png"
           alt="Barman Dhaba Kanha - Traditional Highway Restaurant"
           fill
           className="object-cover"

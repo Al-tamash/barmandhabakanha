@@ -5,24 +5,24 @@ import Image from "next/image";
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80",
+    src: "/images/thaliimg.png",
     alt: "Delicious North Indian Thali at Barman Dhaba",
     label: "Our Specialties",
   },
   {
-    src: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+    src: "/images/dhabainteriorimg.png",
+    alt: "Traditional Dhaba Interior at Barman Dhaba",
+    label: "Cozy Interior",
+  },
+  {
+    src: "/images/tandoorsectionimg.png",
+    alt: "Fresh Tandoori Items at Barman Dhaba",
+    label: "Tandoor Fresh",
+  },
+  {
+    src: "/images/outdoorseatingimg.png",
     alt: "Comfortable Outdoor Seating at Barman Dhaba",
-    label: "Cozy Seating",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&q=80",
-    alt: "Barman Dhaba Exterior View",
-    label: "Our Dhaba",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
-    alt: "Barman Dhaba Night View",
-    label: "Night Ambiance",
+    label: "Outdoor Ambiance",
   },
 ];
 

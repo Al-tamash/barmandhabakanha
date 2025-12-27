@@ -19,7 +19,7 @@ export function About() {
           >
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1000&q=80"
+                src="/images/aboutsectionimg.png"
                 alt="Family dining at Barman Dhaba Kanha"
                 fill
                 className="object-cover"
